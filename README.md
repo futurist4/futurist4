@@ -28,6 +28,7 @@
 | Project | Description |
 | :--- | :--- |
 | [**UnSnail**](https://github.com/futurist4/unsnail) | Fast, native Windows uninstaller & deep leftover cleaner written in Rust |
+| [**waybettercode**](https://github.com/futurist4/waybettercode) | Minimal engineering skill suite: smallest complete diffs, AST context compression, and 5-axis reviews |
 | [**waybetterui**](https://github.com/futurist4/waybetterui) | Production-safe web UI & landing page standard for AI agents |
 | [**waybetterapp**](https://github.com/futurist4/waybetterapp) | Native desktop GUI skill suite for AI agents |
 | [**waybetterlogin**](https://github.com/futurist4/waybetterlogin) | Authentication flow skill for AI agents |
