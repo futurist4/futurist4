@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:4f46e5&height=140&section=header&text=futurista&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="futurista" />
 
-**Open-source UI standards, agent skills, and native Rust desktop tools.**
+**Developer building desktop apps, web software, and everyday tools.**
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=futurist4&color=7c3aed&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -27,11 +27,11 @@
 
 | Project | Description |
 | :--- | :--- |
-| [**UnSnail**](https://github.com/futurist4/unsnail) | Fast, native Windows uninstaller & deep leftover cleaner written in Rust |
-| [**waybettercode**](https://github.com/futurist4/waybettercode) | Minimal engineering skill suite: smallest complete diffs, AST context compression, and 5-axis reviews |
-| [**waybetterui**](https://github.com/futurist4/waybetterui) | Production-safe web UI & landing page standard for AI agents |
-| [**waybetterapp**](https://github.com/futurist4/waybetterapp) | Native desktop GUI skill suite for AI agents |
-| [**waybetterlogin**](https://github.com/futurist4/waybetterlogin) | Authentication flow skill for AI agents |
+| [**UnSnail**](https://github.com/futurist4/unsnail) | Fast Windows uninstaller and deep leftover cleaner written in Rust |
+| [**waybettercode**](https://github.com/futurist4/waybettercode) | Minimal coding workflow, code reviews, and smart context compression |
+| [**waybetterui**](https://github.com/futurist4/waybetterui) | Clean web UI and landing page rules for building real frontends |
+| [**waybetterapp**](https://github.com/futurist4/waybetterapp) | Desktop GUI spacing, motion, and state rules for native apps |
+| [**waybetterlogin**](https://github.com/futurist4/waybetterlogin) | Auth flow rules for building secure login and session lifecycles |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:7c3aed&height=100&section=footer" width="100%" alt="footer" />
 
