@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,ts,js,react,nextjs,tailwind,html,css,nodejs,git,github,windows&theme=dark&perline=6" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=rust,ts,js,react,nextjs,tailwind,html,css,nodejs,git,github,windows&theme=dark&perline=12" alt="Tech Stack" />
   </a>
 </p>
 
@@ -31,5 +31,7 @@
 | [**waybetterui**](https://github.com/futurist4/waybetterui) | Production-safe web UI & landing page standard for AI agents |
 | [**waybetterapp**](https://github.com/futurist4/waybetterapp) | Native desktop GUI skill suite for AI agents |
 | [**waybetterlogin**](https://github.com/futurist4/waybetterlogin) | Authentication flow skill for AI agents |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:7c3aed&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
